@@ -4,7 +4,8 @@ Welcome to the voacapl wiki!
 As voacapl is port of VOACAP, much of the information here is applicable to VOACAP as well.
 ## Input Cards
 The formatting of the input deck is critical to the operation of voacap and many 'bugs' can be traced to malformed deck.  This section defines the formatting of the input deck.
-ANTENNA
+
+### ANTENNA
 This card is used to define the characteristics of the transmit and receive antennas and is formatted as follows;
 
     ANTENNA       1    1    2   30     0.000[harris/1912@9M.ANW   ]  0.0    0.4000
