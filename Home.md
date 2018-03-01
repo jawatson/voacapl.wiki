@@ -3,7 +3,7 @@ Welcome to the voacapl wiki!
 # VOACAPl User's Guide
 As voacapl is port of VOACAP, much of the information here is applicable to VOACAP as well.
 ## Input Cards
-The formatting of the input deck is critical to the operation of voacap and many 'bugs' can be traced to malformed deck.  This section defines the formatting of the input deck.
+The formatting of the input *deck* is critical to the operation of voacap and many 'bugs' can be traced to a malformed deck.  This section defines the formatting of the input deck.
 
 ### ANTENNA
 This card is used to define the characteristics of the transmit and receive antennas and is formatted as follows;
@@ -17,12 +17,13 @@ This is read by voacapl with the following;
 
 |Columns |Name | Format |Description |
 |--------|-----|--------|------------|
-|1-10 |IAT |A10 |Antenna Type (1 = Transmit, 2 = Receive) |
-|11-15 |iantr |I5 |integer value to identify antenna |
-|16-20 |minfreq |I5 |Minimum frequency of operation |
-|21-25 |maxfreq |I5 |maximum frequency of operation |
-| |designfreq |F10.3 |Antenna design frequency |
-| |antfile  |A21 |Filepath to the relevant antenna file (relative to the itshfbc directory) |
-| |beammain |f5.1 |Antenna bearing (degrees) |
-| |pwerkw |f10.4 |Power (kW) |
+|1-10 |Label |10X  |ANTENNA Label
+|11-15 |IAT |I5 |Antenna Type (1 = Transmit, 2 = Receive) |
+|16-20 |iantr |I5 |integer value to identify antenna |
+|21-25 |minfreq |I5 |Minimum frequency of operation |
+|26-30 |maxfreq |I5 |maximum frequency of operation |
+|31-40 |designfreq |F10.3 |Antenna design frequency |
+|41-62 |antfile  |A21 |Filepath to the relevant antenna file (relative to the itshfbc directory) |
+|63-68 |beammain |f5.1 |Antenna bearing (degrees) |
+|69-79 |pwerkw |f10.4 |Power (kW) |
 
