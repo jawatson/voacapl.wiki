@@ -1,25 +1,28 @@
-Welcome to the voacapl wiki!
 
 # VOACAPl User's Guide
-As voacapl is port of VOACAP, much of the information here is applicable to VOACAP as well.
+This guide describes the basic installation and operation of the voacapl application.  As voacapl is port of VOACAP, much of the information here is applicable to VOACAP as well.
 
 ## Setting Up voacapl
-VOACAP requires access to a number of data files containing input parameters, ionospheric coefficient, antenna characteristics etc.  These are stored in a defined hiearchy under a nominated directory name, usually *itshfbc*.  This may be created in your home directory by running the command `makeitshfbc`.
+voacapl requires access to a number of data files containing input parameters, ionospheric coefficient, antenna characteristics etc.  These are stored in a defined hiearchy under a nominated directory name, usually *itshfbc*.  This may be created in your home directory by running the command `makeitshfbc`.
 
 ## Point-to-Point Predictions
-When running voacapl, the location of the itshfbc directory must be specified, i.e.;
+When running voacapl, the location of the `itshfbc` directory must be specified, i.e.;
 
     $ voacapl ~/itshfbc
 
-The above command will run voacapl, reading input parameters from the default location (`itshfbc/run/voacapx.dat`) and writing results to the defualt output file location (`itshfbc/run/voacapx.dat`).  Input and output files may be specified at the comamnd line i.e.
+The above command will run voacapl, reading input parameters from the default location (`itshfbc/run/voacapx.dat`) and writing results to the default output file location (`itshfbc/run/voacapx.dat`).  Input and output files may be specified at the command line i.e.
 
-    $ voacapl ~/itshfbc my_input.dat 
+    $ voacapl ~/itshfbc my_input.dat
     $ voacapl ~/itshfbc my_input.dat my_output.out
 
-By convention, input and output files use the suffixes .dat and .out respectively. 
+By convention, input and output files use the suffixes .dat and .out respectively.
 
-##Absorption Model
-iVoacapl supports both the standard and older IONCAP absorption models.  In addition, modified forms are available for each of these (refer to the [news](http://www.greg-hand.com/hf_news/12_07_08.txt) on Greg Hand's website for further details. The  alternative models may be selected by modifying the contents of the file `itshfbc/database/version.w32`;
+## Sunspot Numbers (SSN)
+Current sun spot predictions may be found at the [proppy website](https://soundbytes.asia/proppy/help/ssn).
+
+ 
+## Absorption Model
+Voacapl supports both the standard and older IONCAP absorption models.  In addition, modified forms are available for each of these (refer to the [news](http://www.greg-hand.com/hf_news/12_07_08.txt) on Greg Hand's website for further details. The  alternative models may be selected by modifying the contents of the file `itshfbc/database/version.w32`;
 
 *  Version 16.1207W = normal code
 *  Version 16.1207I = use old IONCAP absorption model
@@ -29,7 +32,7 @@ iVoacapl supports both the standard and older IONCAP absorption models.  In addi
 In the interests of compatibility with the original Windows based application, the default value is 'W'.  A [comparison between the models](https://soundbytes.asia/proppy/static/blog/voacapssn/voacapssn.pdf) indicates that the modified IONCAP model ('a') is the most accurate when compared to the ITU's D1 Databank of HF field strength data.
 
 The absorption model is global and affects both point-to-point and area predictions.
-    
+
 ### Input Files
 Input files are text based and made up of rows of data, or *cards*.  The collection of cards is soemtimes referred to as the *'deck'*, harking back to the card based I/O of early computer systems.
 
@@ -57,4 +60,3 @@ This is read by voacapl with the following;
 |41-61 |antfile  |A21 |Filepath to the relevant antenna file (relative to the itshfbc directory) |
 |62-66 |beammain |f5.1 |Antenna bearing (degrees) |
 |67-76 |pwerkw |f10.4 |Power (kW) |
-
