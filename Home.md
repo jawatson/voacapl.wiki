@@ -23,7 +23,7 @@ This is read by voacapl with the following;
 |21-25 |minfreq |I5 |Minimum frequency of operation |
 |26-30 |maxfreq |I5 |maximum frequency of operation |
 |31-40 |designfreq |F10.3 |Antenna design frequency |
-|41-62 |antfile  |A21 |Filepath to the relevant antenna file (relative to the itshfbc directory) |
-|63-68 |beammain |f5.1 |Antenna bearing (degrees) |
-|69-79 |pwerkw |f10.4 |Power (kW) |
+|41-61 |antfile  |A21 |Filepath to the relevant antenna file (relative to the itshfbc directory) |
+|62-66 |beammain |f5.1 |Antenna bearing (degrees) |
+|67-76 |pwerkw |f10.4 |Power (kW) |
 
