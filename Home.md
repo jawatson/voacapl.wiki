@@ -98,6 +98,7 @@ The program analysis and predictions are performed for each of the months the us
 
 ### TIME
 Time may now run around midnight (e.g. 22 to 04)
+
 |Columns |Name | Format |Description |
 |--------|-----|--------|------------|
 |1-10 |Label |10X  |TIME Label |
