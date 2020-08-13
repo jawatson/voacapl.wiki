@@ -1,5 +1,5 @@
 
-# VOACAPl User's Guide
+# VOACAPL User's Guide
 This guide describes the basic installation and operation of the voacapl application.  As voacapl is port of VOACAP, much of the information here is applicable to VOACAP as well.
 
 ## Setting Up voacapl
